@@ -4,7 +4,7 @@ Accueil
   auteur
 
 Installation
-  A partir d'une distribution binaire
+  A partir d'une distribution binaire  
   A partir de la distribution source
 
 Test 
