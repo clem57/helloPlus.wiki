@@ -1,21 +1,23 @@
-Accueil
-  nom du projet
-  description
-  auteur
+# HelloPlus
 
-Installation
-  A partir d'une distribution binaire  
-  A partir de la distribution source
+HelloPlus est un projet JAVA, réalisé dans le cadre du cours de Programmation Avancée Orientée Objet, qui a pour but la lecture d'un fichier CSV contenant des noms et prénoms d'étudiants et l'affichage à l'écran de son contenu.
 
-Test 
-  Test suite (test unitaire pour que l'utilisateur teste sur sa machine)
+## Lancement et exemple
 
-Manuel d'utilisation  
-  Explications + exemples
-  Mettre des copies d'écran
+Lancer un invite de commande  
+Trouver et lancer le fichier Hello  
+Mettre l'option -i puis le chemin et nom du fichier CSV
 
-Manuel technique
-  UML, diag de classe etc
-Licenses
+```bash
+C:\Users\Clément\eclipse-workspace\helloPlus\bindist\bin>hello -i ../../samples/file.csv
+Hello laval clement !
+Hello thomas clement !
+Hello papis florent !
+```
 
-Dépendances
+## Auteur
+Clément LAVAL, Etudiant M1 MIAGE NANCY 2018/2019.
+
+
+## Licence
+Document distribué sous licence [MIT](https://choosealicense.com/licenses/mit/)
